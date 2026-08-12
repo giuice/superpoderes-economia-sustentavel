@@ -1,26 +1,38 @@
-Chegou o momento de refletir sobre a realização da sua Jornada da Extensão, assim como seu desenvolvimento pessoal e acadêmico.
-
-Tenha calma e seja o mais sincero e realista possível em suas respostas.
-
-
-
-Maiores aprendizados
-Qual foi a coisa mais importante que aprendeu com esta Jornada?
-<input />
-1000
-Salvo
-Dificuldades e obstáculos
-Quais foram as maiores dificuldades que encontrou ao longo da Jornada e como as superou?
-<input />
-1000
-Salvo
-Contribuição para a comunidade
-Qual o impacto que a sua solução teve no seu cotidiano ou o dia a dia da sua comunidade?
-<input />
-1000
-Salvo
-Contribuição para sua formação acadêmica
-Qual foi a principal contribuição dessa experiência para a sua formação acadêmica?
-<input/>
-800
-Salvo
+<p></p>
+<p>
+  A observação e o registro de dados na observação participante garantem a documentação precisa das interações e
+  dinâmicas sociais, permitindo análise e interpretação detalhada para a pesquisa.
+</p>
+Registros
+<ul>
+  <li>Registre comportamentos, interações e discursos: você deve anotar tudo o que for relevante para a pesquisa.</li>
+</ul>
+1000 Salvo ​Diário de campo
+<ul>
+  <li>Relate diariamente as experiências, percepções e reflexões sobre o que foi apresentado.</li>
+</ul>
+<a>
+  <i></i>
+  Adicionar relatos
+</a>
+Anotações descritivas e analíticas
+<ul>
+  <li>Anotações descritivas: relatar de forma objetiva o que aconteceu (ações, falas, eventos).</li>
+</ul>
+1000 Salvo
+<ul>
+  <li>Anotações analíticas: faça a interpretação dos dados, relacionando-os com os objetivos da pesquisa.</li>
+</ul>
+<a>
+  <i></i>
+  Adicionar dados e objetivos da pesquisa
+</a>
+Recursos
+<p>
+  Faça gravações e fotografias (se permitido), esses recursos complementam as observações e ajudam na análise posterior.
+</p>
+<ul>
+  <li>clique no campo a seguir e carregue os arquivos.</li>
+</ul>
+<p>Carregando arquivos...</p>
+<a><i></i></a>
