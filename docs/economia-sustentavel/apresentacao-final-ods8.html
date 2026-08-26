@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Superpoderes da IA | Apresentação final ODS 8</title>
+<style>
+  @page { size: 13.333in 7.5in; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #dce3ec; font-family: Arial, Helvetica, sans-serif; color: #171d27; }
+  .slide { position: relative; width: 13.333in; height: 7.5in; overflow: hidden; page-break-after: always; background: linear-gradient(135deg,#fbfaf7,#edf3fa); padding: .68in .78in; }
+  .slide:last-child { page-break-after: auto; }
+  .slide::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: .18in; background: linear-gradient(90deg,#a21942,#d8793d,#f0bd43); }
+  h1 { font-size: 40pt; line-height: 1.05; margin: .18in 0 .12in; letter-spacing: -1px; }
+  h2 { font-size: 28pt; line-height: 1.1; margin: .12in 0 .1in; }
+  .subtitle { color: #58657a; font-size: 18pt; margin-bottom: .35in; }
+  p, li { font-size: 18pt; line-height: 1.33; }
+  ul { margin: .15in 0 0; padding-left: .32in; }
+  li { margin-bottom: .13in; }
+  li::marker { color: #a21942; }
+  .footer { position: absolute; left: .78in; right: .78in; bottom: .25in; font-size: 10.5pt; color: #717d90; display: flex; justify-content: space-between; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: .32in; align-items: stretch; }
+  .grid3 { display: grid; grid-template-columns: repeat(3,1fr); gap: .22in; }
+  .card { background: rgba(255,255,255,.9); border: 1px solid #dce2ea; border-top: 7px solid #a21942; border-radius: 12px; padding: .22in; box-shadow: 0 5px 18px rgba(27,41,65,.08); }
+  .card h3 { margin: 0 0 .1in; font-size: 20pt; }
+  .card p { margin: 0; font-size: 15.5pt; line-height: 1.3; }
+  .accent { color: #a21942; font-weight: 700; }
+  .note { background: #fff4d7; border-left: 7px solid #e6a92e; padding: .16in .2in; border-radius: 8px; font-size: 15pt; line-height: 1.3; }
+  .cover { padding: 0; background: #101826 url('../apresentacao-intervencao/slides/slide-01.png') center/cover no-repeat; color: white; }
+  .cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg,#111927 0%,#111927 56%,rgba(17,25,39,.82) 74%,rgba(17,25,39,.42) 100%); }
+  .cover .content { position: relative; z-index: 2; padding: .82in .8in; width: 8.5in; }
+  .cover h1 { font-size: 49pt; margin-top: .35in; }
+  .cover .kicker { text-transform: uppercase; letter-spacing: 2px; color: #ffd271; font-weight: 700; font-size: 15pt; }
+  .cover .ods { display: inline-block; margin-top: .38in; background: #fff; color: #171d27; padding: .16in .24in; border-radius: 10px; font-size: 18pt; font-weight: 700; }
+  .cover .meta { margin-top: .38in; font-size: 16pt; line-height: 1.45; }
+  .photo-box { min-height: 4.55in; border-radius: 16px; border: 5px solid white; box-shadow: 0 7px 22px rgba(27,41,65,.18); background-image: url('../apresentacao-intervencao/slides/slide-02.png'); background-size: 12.8in 7.2in; background-position: right center; }
+  .photo-slide { padding: 0; background: #f5f7fa; }
+  .photo-slide::before { display: none; }
+  .photo-slide img { width: 100%; height: 100%; object-fit: cover; }
+  .metric { font-size: 31pt; font-weight: 700; color: #a21942; margin-bottom: .05in; }
+  .small { font-size: 14pt; color: #5f6b7e; line-height: 1.3; }
+</style>
+</head>
+<body>
+
+<section class="slide cover">
+  <div class="content">
+    <div class="kicker">Intervenção de extensão universitária</div>
+    <h1>Superpoderes da IA</h1>
+    <h2>tecnologia acessível para o trabalho e a economia local sustentável</h2>
+    <div class="ods">ODS 8 | Trabalho Decente e Crescimento Econômico</div>
+    <div class="meta">Oficina “Aprendendo o Básico pra Lidar com IA”<br>16 de abril de 2026 | CEDEC, Campanha, MG</div>
+  </div>
+</section>
+
+<section class="slide">
+  <h1>Problema diagnosticado</h1>
+  <div class="subtitle">O acesso à ferramenta não garante um uso adequado</div>
+  <div class="grid2">
+    <div>
+      <ul>
+        <li>Parte da comunidade percebia a IA como algo técnico ou distante.</li>
+        <li>Iniciantes tinham dificuldade para fornecer contexto, definir critérios e revisar respostas.</li>
+        <li>Pedidos vagos produziam resultados genéricos e pouco ligados às necessidades reais.</li>
+        <li>Os usos de maior interesse envolviam trabalho, estudos, mensagens, organização e pequenos negócios.</li>
+      </ul>
+    </div>
+    <div class="photo-box" aria-label="Registro fotográfico da oficina"></div>
+  </div>
+  <div class="footer"><span>Superpoderes da IA</span><span>2</span></div>
+</section>
+
+<section class="slide">
+  <h1>A intervenção</h1>
+  <div class="subtitle">Uma oficina presencial de 60 minutos para iniciantes</div>
+  <div class="grid3">
+    <div class="card"><h3>Público</h3><p>Trabalhadores, pequenos empreendedores, professores, estudantes e moradores de Campanha e região.</p></div>
+    <div class="card"><h3>Abordagem</h3><p>Linguagem simples, exemplos locais, comparação de respostas, demonstrações ao vivo e participação do público.</p></div>
+    <div class="card"><h3>Recursos</h3><p>CEDEC, apresentação, roteiro, guia prático, materiais digitais e ferramentas de IA gratuitas ou de baixo custo.</p></div>
+  </div>
+  <div class="note" style="margin-top:.32in"><strong>Objetivo:</strong> ensinar formas práticas e responsáveis de usar a IA em tarefas de trabalho, estudo, comunicação e organização.</div>
+  <div class="footer"><span>Superpoderes da IA</span><span>3</span></div>
+</section>
+
+<section class="slide">
+  <h1>Os três superpoderes</h1>
+  <div class="subtitle">Uma sequência simples para orientar a conversa com a IA</div>
+  <div class="grid3">
+    <div class="card"><h3>1. Dê Contexto</h3><p>Explique o objetivo, o público, a situação e o resultado esperado.</p></div>
+    <div class="card"><h3>2. Seja Específico</h3><p>Defina formato, tamanho, tom, finalidade, limites e critérios.</p></div>
+    <div class="card"><h3>3. Itere</h3><p>Trabalhe pelas etapas Explorar, Planejar e Executar, revisando cada resultado.</p></div>
+  </div>
+  <div class="note" style="margin-top:.34in">A comparação entre um pedido vago e outro detalhado tornou visível a influência da orientação humana sobre a resposta.</div>
+  <div class="footer"><span>Superpoderes da IA</span><span>4</span></div>
+</section>
+
+<section class="slide photo-slide">
+  <img src="../apresentacao-intervencao/slides/slide-05.png" alt="Registros fotográficos da oficina no CEDEC">
+</section>
+
+<section class="slide">
+  <h1>Conexão com o ODS 8</h1>
+  <div class="subtitle">Qualificação, tecnologia e atividade produtiva local</div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Meta 8.2</h3>
+      <p>A adaptação brasileira relaciona produtividade à modernização tecnológica, gestão e qualificação do trabalhador.</p>
+    </div>
+    <div class="card">
+      <h3>Meta 8.3</h3>
+      <p>Aborda trabalho digno, empreendedorismo, inovação e crescimento das micro e pequenas empresas.</p>
+    </div>
+  </div>
+  <ul style="margin-top:.32in">
+    <li>A oficina desenvolve competências aplicáveis à comunicação, ao planejamento e à organização do trabalho.</li>
+    <li>O eixo sustentável é econômico e social: acesso ao conhecimento, autonomia e uso de recursos digitais acessíveis.</li>
+  </ul>
+  <div class="footer"><span>Fontes: Ipea e Nações Unidas no Brasil</span><span>6</span></div>
+</section>
+
+<section class="slide">
+  <h1>O que apareceu na prática</h1>
+  <div class="subtitle">Reações e aplicações observadas durante a oficina</div>
+  <ul>
+    <li>A comparação entre pedidos vagos e detalhados gerou interesse e surpresa.</li>
+    <li>O método Explorar, Planejar e Executar mostrou que a IA também pode fazer perguntas antes de responder.</li>
+    <li>Um professor relacionou o método ao planejamento de aulas para alunos com necessidades específicas.</li>
+    <li>Surgiram perguntas sobre aulas, estudos, mensagens, organização de ideias e divulgação de pequenos negócios.</li>
+  </ul>
+  <div class="note">As reações indicam compreensão durante a oficina. Elas não devem ser convertidas em aumento de renda, vendas ou redução de custos não medidos.</div>
+  <div class="footer"><span>Registros da observação participante</span><span>7</span></div>
+</section>
+
+<section class="slide">
+  <h1>Resultados e alcance</h1>
+  <div class="subtitle">Aprendizado imediato e materiais que continuam disponíveis</div>
+  <div class="grid3">
+    <div class="card"><div class="metric">35</div><p>pessoas beneficiadas, conforme estimativa do projeto. O número não representa presença confirmada.</p></div>
+    <div class="card"><h3>Aprendizado</h3><p>Reconhecimento da diferença entre pedidos vagos e detalhados e da necessidade de revisar respostas.</p></div>
+    <div class="card"><h3>Continuidade</h3><p>Apresentação e guia prático disponíveis para que os participantes retomem as técnicas.</p></div>
+  </div>
+  <div class="note" style="margin-top:.32in">O tempo de 60 minutos foi o único limite relevante e abriu espaço para um treinamento avançado com mais prática.</div>
+  <div class="footer"><span>Superpoderes da IA</span><span>8</span></div>
+</section>
+
+<section class="slide">
+  <h1>Conclusão</h1>
+  <div class="subtitle">Tecnologia acessível depende de orientação e análise humana</div>
+  <p>Iniciantes compreendem melhor a inteligência artificial quando recebem orientações simples e veem exemplos ligados à própria rotina.</p>
+  <p>A intervenção respondeu ao problema inicial ao ensinar como fornecer contexto, definir critérios e trabalhar pelas etapas Explorar, Planejar e Executar.</p>
+  <p>A ação se conecta ao ODS 8 pela qualificação para o trabalho, pela autonomia produtiva e pelo acesso a recursos digitais de baixo custo.</p>
+  <div class="note">A oficina apresentou os fundamentos. Aplicações mais específicas podem ser desenvolvidas em um treinamento avançado.</div>
+  <div class="footer"><span>Superpoderes da IA | Campanha, MG</span><span>9</span></div>
+</section>
+
+</body>
+</html>

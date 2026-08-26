@@ -1,38 +1,28 @@
-<p></p>
-<p>
-  A observação e o registro de dados na observação participante garantem a documentação precisa das interações e
-  dinâmicas sociais, permitindo análise e interpretação detalhada para a pesquisa.
-</p>
-Registros
-<ul>
-  <li>Registre comportamentos, interações e discursos: você deve anotar tudo o que for relevante para a pesquisa.</li>
-</ul>
-1000 Salvo ​Diário de campo
-<ul>
-  <li>Relate diariamente as experiências, percepções e reflexões sobre o que foi apresentado.</li>
-</ul>
-<a>
-  <i></i>
-  Adicionar relatos
-</a>
-Anotações descritivas e analíticas
-<ul>
-  <li>Anotações descritivas: relatar de forma objetiva o que aconteceu (ações, falas, eventos).</li>
-</ul>
-1000 Salvo
-<ul>
-  <li>Anotações analíticas: faça a interpretação dos dados, relacionando-os com os objetivos da pesquisa.</li>
-</ul>
-<a>
-  <i></i>
-  Adicionar dados e objetivos da pesquisa
-</a>
-Recursos
-<p>
-  Faça gravações e fotografias (se permitido), esses recursos complementam as observações e ajudam na análise posterior.
-</p>
-<ul>
-  <li>clique no campo a seguir e carregue os arquivos.</li>
-</ul>
-<p>Carregando arquivos...</p>
-<a><i></i></a>
+Nesta fase, a avaliação foca nas competências exercidas durante a construção, execução e análise da intervenção. O estudante deve refletir sobre sua contribuição para a transformação local, a coerência da ação com os princípios da extensão e a relação da proposta com os Objetivos de Desenvolvimento Sustentável (ODS).
+
+
+Essa avaliação é fundamental para a consolidação de uma postura proativa, responsável e transformadora diante da realidade social.
+
+Maiores aprendizados
+Qual foi o aprendizado mais importante com esta Jornada?
+
+
+1000
+Salvo
+Dificuldades e obstáculos
+Quais foram as maiores dificuldades encontradas ao longo da Jornada e como elas foram superadas?
+
+
+1000
+Salvo
+Contribuição para a comunidade
+Qual o impacto que a solução teve no cotidiano ou o dia a dia da comunidade parceira do projeto?
+
+
+1000
+Salvo
+Contribuição para formação acadêmica
+Qual foi a principal contribuição dessa experiência para a sua formação acadêmica?
+
+
+800
